@@ -121,6 +121,25 @@ The most-used width is **19.7 mil**. On the outer layers, L1 runs mostly horizon
 
 The board was opened read-only in PADS Professional through its automation interface. Traces, vias, pads, plane outlines and part outlines were exported, then drawn and measured with Python and matplotlib. Nothing was changed or saved in the board. The screenshots in this README come straight from PADS Professional; any silkscreen text that names the client's product was blacked out.
 
+## Applications
+
+- Wireless microphone receiver and PA mixer products
+- Example of dense 2-layer routing with separate analog, digital and RF rails
+- Audio grounding reference
+
+## FAQ
+
+<details><summary><b>How do 356 parts fit on 2 layers?</b></summary>
+
+Careful placement, 4 mil traces at fine-pitch pins and over a thousand vias to hop between layers.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **wireless microphone receiver PCB** · **audio mixer PCB layout** · **2 layer dense PCB** · **wireless mic mixer PCB**.
+
+
 ## More layouts
 
 <table>
