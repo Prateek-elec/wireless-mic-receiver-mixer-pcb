@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="docs/banner.png" alt="PADS layout T800" width="100%"/>
+<img src="docs/banner.png" alt="Wireless Mic Receiver Mixer" width="100%"/>
 
-**T800: a 2-layer, 220 × 160 mm PCB layout with 356 parts and 232 nets, placed and routed in Siemens PADS Professional.**
+**Wireless microphone receiver and mixer with channel scan. A 2-layer, 220 × 160 mm PCB layout with 356 parts and 232 nets, placed and routed in Siemens PADS Professional.**
 
 ![layers](https://img.shields.io/badge/layers-2-a855f7?style=for-the-badge)
 ![parts](https://img.shields.io/badge/parts-356-3b82f6?style=for-the-badge)
